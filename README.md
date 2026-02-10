@@ -17,8 +17,8 @@ Offer a user-friendly web interface
 # Technologies Used
 
 Programming Language: Python
-Framework: Streamlit
-Libraries: PyPDF2, NLTK, Pandas, Scikit-learn
+,Framework: Streamlit
+,Libraries: PyPDF2, NLTK, Pandas, Scikit-learn
 Concepts: NLP, Skill Matching, Rule-based AI
 
 # System Workflow
