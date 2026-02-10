@@ -29,3 +29,6 @@ Skills are identified using NLP
 Resume skills are matched with job role requirements
 Job recommendations and scores are generated
 Missing skills and improvement tips are displayed
+
+# Deploy Link 
+https://smart-resume-analyzer-and-job-recommendation-system-azvdf9fn8z.streamlit.app/
